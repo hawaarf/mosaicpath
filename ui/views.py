@@ -2,7 +2,8 @@
 
 import streamlit as st
 
-from catalog import UPDATED
+from catalog import ROOT, UPDATED
+from ui.data_views import chapter_data
 from ui.layout import external
 
 CHAPTERS = (
@@ -128,13 +129,15 @@ LEGACY_LINKS = {
 
 
 def guide_html():
+    data = chapter_data()
     toc = "".join(
         f'<li><a href="#{slug}">{title}</a></li>' for slug, title, _, _ in CHAPTERS
     )
     chapters = "".join(
         f'<section class="mp-chapter" id="{slug}" aria-labelledby="{slug}-heading" tabindex="-1">'
         f'<span class="mp-chapter-number" aria-hidden="true">{index:02d}</span>'
-        f'<h2 id="{slug}-heading">{title}</h2><p class="mp-intro">{intro}</p>{body}</section>'
+        f'<h2 id="{slug}-heading">{title}</h2><p class="mp-intro">{intro}</p>'
+        f'{body}{data.get(slug, "")}</section>'
         for index, (slug, title, intro, body) in enumerate(CHAPTERS, 1)
     )
     return f"""
@@ -186,7 +189,8 @@ def guide_html():
 
 
 def render_guide(old_view):
-    st.html(guide_html())
+    scroll_script = (ROOT / "ui" / "scroll.html").read_text(encoding="utf-8")
+    st.html(guide_html() + scroll_script, unsafe_allow_javascript=True)
     anchor = LEGACY_LINKS.get(old_view)
     if anchor:
         st.html(

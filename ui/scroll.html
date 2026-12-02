@@ -1,0 +1,13 @@
+<script>
+(() => {
+  window.mosaicpathScrollObserver?.disconnect();
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      entry.target.dataset.visible = String(entry.isIntersecting);
+    }
+  }, { rootMargin: "-3% 0px -7% 0px", threshold: 0.04 });
+  window.mosaicpathScrollObserver = observer;
+  document.querySelectorAll("[data-mp-reveal]").forEach(block => observer.observe(block));
+})();
+</script>
