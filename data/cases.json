@@ -1,0 +1,101 @@
+[
+  {
+    "case_id": "A",
+    "stream": "MI",
+    "title": "Kasus A — Kopi Kenangan: mendengar konsumen, bukan sekadar menghitung likes",
+    "company": "Kopi Kenangan",
+    "problem": "Kebutuhan memahami percakapan konsumen dan posisi kompetitif.",
+    "documented_action": "Tim digital marketing memakai Meltwater untuk memonitor percakapan.",
+    "reported_result": "Vendor melaporkan alur analisis lebih efisien dan pandangan sentimen lebih jelas.",
+    "limitations": "Studi pelanggan vendor.",
+    "source_ids": [
+      "S21"
+    ],
+    "portfolio_application": "Buat brief brand dan peta keluhan."
+  },
+  {
+    "case_id": "B",
+    "stream": "MI",
+    "title": "Kasus B — Softex Indonesia: early warning untuk reputasi",
+    "company": "Softex Indonesia",
+    "problem": "Deteksi isu reputasi sejak dini.",
+    "documented_action": "Deskripsi pekerjaan mencakup pemantauan media, sentimen dan isu industri.",
+    "reported_result": null,
+    "limitations": "Bukti dari deskripsi kerja.",
+    "source_ids": [
+      "S15"
+    ],
+    "portfolio_application": "Buat alert dan matriks prioritas isu."
+  },
+  {
+    "case_id": "C",
+    "stream": "MI",
+    "title": "Kasus C — M-DAQ: informasi publik dalam screening risiko",
+    "company": "M-DAQ",
+    "problem": "Menilai sinyal adverse media dalam payment screening.",
+    "documented_action": "Deskripsi kerja mencakup alert media, sanksi dan PEP.",
+    "reported_result": null,
+    "limitations": "Bukti dari deskripsi kerja.",
+    "source_ids": [
+      "S20"
+    ],
+    "portfolio_application": "Buat evidence log dan alasan eskalasi."
+  },
+  {
+    "case_id": "D",
+    "stream": "OTT",
+    "title": "Kasus D — Vidio: olahraga dan konten lokal sebagai pembeda",
+    "company": "Vidio",
+    "problem": "Membangun alasan bagi penonton untuk kembali.",
+    "documented_action": "Laporan MPA menyoroti olahraga dan konten lokal.",
+    "reported_result": "MPA melaporkan 5 juta pelanggan berbayar dan lebih dari 20% engagement premium VOD Indonesia pada Q2 2025.",
+    "limitations": "Riset pasar eksternal.",
+    "source_ids": [
+      "S28"
+    ],
+    "portfolio_application": "Bandingkan katalog dan paket publik."
+  },
+  {
+    "case_id": "E",
+    "stream": "OTT",
+    "title": "Kasus E — Netflix: keputusan produk diuji melalui eksperimen",
+    "company": "Netflix",
+    "problem": "Menilai perubahan fitur sebelum peluncuran.",
+    "documented_action": "Netflix mendokumentasikan penggunaan kontrol dan treatment pada eksperimen.",
+    "reported_result": null,
+    "limitations": "Publikasi metode eksperimen.",
+    "source_ids": [
+      "S41"
+    ],
+    "portfolio_application": "Susun hipotesis, metrik dan guardrail."
+  },
+  {
+    "case_id": "F",
+    "stream": "OTT",
+    "title": "Kasus F — Netflix: transparansi data konten sebagai latihan content analytics",
+    "company": "Netflix",
+    "problem": "Membaca performa judul dari data terbuka.",
+    "documented_action": "Netflix menerbitkan laporan engagement.",
+    "reported_result": "Netflix melaporkan lebih dari 97 miliar jam ditonton pada H1 2026.",
+    "limitations": "Jam menonton berasal dari laporan perusahaan.",
+    "source_ids": [
+      "S42",
+      "S43"
+    ],
+    "portfolio_application": "Bandingkan genre dan wilayah dengan metadata yang sah."
+  },
+  {
+    "case_id": "G",
+    "stream": "OTT",
+    "title": "Kasus G — Netflix: model iklan membuka fungsi baru",
+    "company": "Netflix",
+    "problem": "Memperluas model bisnis paket beriklan.",
+    "documented_action": "Netflix mengumumkan rencana ekspansi pada 2027.",
+    "reported_result": null,
+    "limitations": "Pengumuman rencana.",
+    "source_ids": [
+      "S44"
+    ],
+    "portfolio_application": "Petakan pricing, pengukuran dan inventory."
+  }
+]

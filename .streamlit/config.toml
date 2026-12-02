@@ -1,0 +1,17 @@
+[server]
+enableStaticServing = true
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#592395"
+backgroundColor = "#FAF8FE"
+secondaryBackgroundColor = "#F3ECFC"
+textColor = "#151124"
+font = "sans serif"

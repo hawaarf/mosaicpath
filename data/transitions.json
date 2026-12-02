@@ -1,0 +1,212 @@
+[
+  {
+    "from_role": "MI",
+    "to_role": "Social Listening / PR Measurement",
+    "proximity": "Dekat",
+    "transfer": "Analisis coverage, sentiment, reporting",
+    "skill_gaps": [
+      "AMEC, tujuan komunikasi, evaluasi outcome"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "MI",
+    "to_role": "Corporate Communications / Reputation",
+    "proximity": "Dekat",
+    "transfer": "Issue brief, narasi, monitoring",
+    "skill_gaps": [
+      "Media relations, crisis protocol, writing"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "MI",
+    "to_role": "Corporate Affairs / Public Affairs",
+    "proximity": "Dekat–menengah",
+    "transfer": "Monitoring kebijakan, stakeholder insight",
+    "skill_gaps": [
+      "Regulasi sektor, policy analysis, advocacy ethics"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "MI",
+    "to_role": "Market / Competitive Intelligence",
+    "proximity": "Dekat–menengah",
+    "transfer": "Desk research, competitor tracking",
+    "skill_gaps": [
+      "Market sizing, industry economics, competitive framework"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "MI",
+    "to_role": "Consumer / CX Insights",
+    "proximity": "Menengah",
+    "transfer": "Analisis tema, audience understanding",
+    "skill_gaps": [
+      "Survey design, interview, sampling, basic statistics"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "MI",
+    "to_role": "BI / Data Analyst",
+    "proximity": "Menengah",
+    "transfer": "Data cleaning, dashboard, storytelling",
+    "skill_gaps": [
+      "SQL joins, data model, ETL dasar, data quality"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "MI",
+    "to_role": "Strategy / Consulting",
+    "proximity": "Menengah",
+    "transfer": "Synthesis, issue framing, executive brief",
+    "skill_gaps": [
+      "Financial modeling, structured problem solving, case interview"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "MI",
+    "to_role": "Reputational Risk / Compliance",
+    "proximity": "Menengah",
+    "transfer": "External signal, evidence verification",
+    "skill_gaps": [
+      "AML/KYC jika relevan, risk controls, sector regulation"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "MI",
+    "to_role": "Product Analyst / Growth Analyst",
+    "proximity": "Menengah",
+    "transfer": "Analitik, insight, rekomendasi",
+    "skill_gaps": [
+      "Event analytics, SQL, funnel, experimentation"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "MI",
+    "to_role": "Data Scientist / NLP Engineer",
+    "proximity": "Lanjutan",
+    "transfer": "Teks, domain knowledge, labeling",
+    "skill_gaps": [
+      "Statistik, Python, ML evaluation, software engineering, deployment"
+    ],
+    "research_section": "5.1"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Content Strategy / Curation",
+    "proximity": "Dekat",
+    "transfer": "Audience insight, performance konten",
+    "skill_gaps": [
+      "Programming, hak dan metadata"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Product Operations",
+    "proximity": "Dekat",
+    "transfer": "CMS, koordinasi, release, QA",
+    "skill_gaps": [
+      "SOP, incident tracking, process metrics"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Associate Product Manager",
+    "proximity": "Dekat–menengah",
+    "transfer": "Product thinking, KPI, stakeholder",
+    "skill_gaps": [
+      "PRD, discovery, prioritization, delivery"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Growth / CRM",
+    "proximity": "Menengah",
+    "transfer": "Engagement, funnel, retensi",
+    "skill_gaps": [
+      "Lifecycle segmentation, experiment, attribution"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Product Analyst",
+    "proximity": "Menengah",
+    "transfer": "KPI dan user behavior",
+    "skill_gaps": [
+      "SQL, event schema, statistik eksperimen"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "UX Research",
+    "proximity": "Menengah",
+    "transfer": "Pemahaman audiens, usability",
+    "skill_gaps": [
+      "Interview, sampling, research synthesis, consent"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Partnership / Business Development",
+    "proximity": "Menengah",
+    "transfer": "Konten dan distribusi",
+    "skill_gaps": [
+      "Negosiasi, unit economics, business case"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Product Marketing",
+    "proximity": "Menengah",
+    "transfer": "Positioning konten dan pengguna",
+    "skill_gaps": [
+      "Go-to-market, segmentasi, messaging"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Product Manager fintech / e-commerce / SaaS",
+    "proximity": "Menengah",
+    "transfer": "Roadmap, discovery, koordinasi",
+    "skill_gaps": [
+      "Domain baru, risk/payment atau B2B workflow"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Ad Product / Monetization",
+    "proximity": "Menengah–lanjutan",
+    "transfer": "Subscription, engagement, business model",
+    "skill_gaps": [
+      "Ad tech, pricing, measurement, privacy"
+    ],
+    "research_section": "5.2"
+  },
+  {
+    "from_role": "OTT",
+    "to_role": "Technical PM / Streaming Engineer",
+    "proximity": "Lanjutan",
+    "transfer": "Domain streaming, requirements",
+    "skill_gaps": [
+      "API, architecture, CDN/DRM, coding sesuai role"
+    ],
+    "research_section": "5.2"
+  }
+]
