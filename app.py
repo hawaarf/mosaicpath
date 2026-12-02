@@ -1,28 +1,12 @@
-"""Streamlit entrypoint for the MosaicPath career guide."""
+"""MosaicPath public career guide."""
 
 import streamlit as st
 
-from ui import audio, views
-from ui.layout import footer, shell
+from catalog import ROOT
+from ui import audio
+from ui.views import render_guide
 
-PAGES = {
-    "home": ("Beranda", views.home),
-    "mi": ("Media Intelligence", views.media_intelligence),
-    "ott": ("OTT & Product", views.ott),
-    "career": ("Career Explorer", views.career_explorer),
-    "mobility": ("Career Mobility", views.mobility),
-    "readiness": ("Roadmap 12 minggu", views.readiness),
-    "assessment": ("Self-Assessment", views.assessment),
-    "mosaic": ("Mosaic in Action", views.mosaic),
-    "research": ("Research Library", views.research_library),
-}
-
-view = st.query_params.get("view", "home")
-if view not in PAGES:
-    view = "home"
-title, render = PAGES[view]
-st.set_page_config(page_title=f"{title} · MosaicPath", page_icon="🟣", layout="wide")
-shell(view)
-render()
-footer()
+st.set_page_config(page_title="MosaicPath · Panduan Karier Media", page_icon="🟣", layout="wide")
+st.html(ROOT / "ui" / "theme.css")
+render_guide(st.query_params.get("view"))
 audio.render()

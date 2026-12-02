@@ -1,6 +1,6 @@
 # MosaicPath
 
-Panduan eksplorasi karier Media Intelligence dan OTT & Product untuk Produksi Media UI 25/26, dari Mosaic × POLAR Lab. Konten riset bertanggal 2 Desember 2026.
+Panduan satu halaman untuk mengenal Media Intelligence dan OTT & Product, dari Mosaic × POLAR Lab untuk Produksi Media UI. Urutan baca mencakup pengenalan, cara kerja, pilihan karier, langkah belajar, dan kegiatan Mosaic.
 
 ## Jalankan secara lokal
 
@@ -22,6 +22,6 @@ Pilih repositori `hawaarf/mosaicpath`, branch `main`, dan entrypoint `app.py`. G
 
 ## Pemeliharaan riset
 
-Perbarui `data/research.md`, `data/metrics.json`, dan `data/sources.tsv` berdasarkan sumber yang dapat ditelusuri. Jaga kesesuaian ID sumber, definisi metrik, periode, wilayah, dan status data. Jalankan `python catalog.py` setelah penyuntingan tabel peran, kasus atau transisi, lalu jalankan tes. Posting pekerjaan adalah contoh historis. Periksa tautan secara berkala, terutama posting dan folder Drive yang memerlukan akses.
+Sunting isi panduan di `ui/views.py`. Bahan dasar ada di `data/research.md` dan `data/sources.tsv`. Cocokkan perubahan isi dengan sumber dan jalankan tes untuk memeriksa tautan bagian panduan. Periksa tautan secara berkala, terutama folder Drive yang memerlukan akses.
 
-Pilihan refleksi dan checklist hanya berlaku di sesi aplikasi. Preferensi audio disimpan di browser.
+Preferensi audio disimpan di browser.

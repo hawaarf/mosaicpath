@@ -1,9 +1,26 @@
 import math
 import unittest
+from html.parser import HTMLParser
 
 from catalog import REFERENCE, build_catalogs, records, references, research, sources
-from ui.charts import METRICS, figure
-from ui.views import match_role
+from ui.views import CHAPTERS, LEGACY_LINKS, guide_html
+
+
+class GuideParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = []
+        self.fragments = []
+        self.form_count = 0
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if "id" in attributes:
+            self.ids.append(attributes["id"])
+        if tag == "a" and attributes.get("href", "").startswith("#"):
+            self.fragments.append(attributes["href"][1:])
+        if tag == "form":
+            self.form_count += 1
 
 
 class ResearchDataTest(unittest.TestCase):
@@ -13,10 +30,9 @@ class ResearchDataTest(unittest.TestCase):
         self.assertEqual(set(links), set(references(research())))
         self.assertEqual(dict(REFERENCE.findall(research())), {k: v["url"] for k, v in links.items()})
 
-    def test_metrics_have_valid_sources_and_renderable_charts(self):
+    def test_metrics_have_valid_sources(self):
         metrics = records("metrics")
         self.assertEqual(len({x["id"] for x in metrics}), 32)
-        self.assertEqual({x["chart_id"] for x in metrics}, set(METRICS))
         for row in metrics:
             self.assertTrue(math.isfinite(row["value"]))
             self.assertTrue(row["status"])
@@ -24,10 +40,6 @@ class ResearchDataTest(unittest.TestCase):
                 self.assertEqual(row["status"], "simulation")
             else:
                 self.assertIn(row["source_id"], sources())
-        for name in METRICS:
-            rows = [row for row in metrics if row["chart_id"] == name]
-            if len({row["unit"] for row in rows}) == 1:
-                self.assertTrue(figure(name, rows).to_json())
 
     def test_generated_catalogs_match_research_and_link_evidence(self):
         for name, data in build_catalogs().items():
@@ -43,10 +55,16 @@ class ResearchDataTest(unittest.TestCase):
             self.assertTrue(entry["source_ids"])
             for sid in entry["source_ids"]:
                 self.assertIn(sid, sources())
-        samples = [r for r in roles if r["title"] == "Content Analyst"]
-        self.assertTrue(samples)
-        self.assertTrue(match_role(samples[0], "KONTEN"))
-        self.assertFalse(match_role(samples[0], "astronot"))
+
+    def test_guide_links_follow_chapter_order(self):
+        parser = GuideParser()
+        parser.feed(guide_html())
+        chapters = [slug for slug, *_ in CHAPTERS]
+        self.assertEqual([slug for slug in parser.ids if slug in chapters], chapters)
+        self.assertEqual([slug for slug in parser.fragments[3:] if slug in chapters], chapters)
+        self.assertEqual(len(parser.ids), len(set(parser.ids)))
+        self.assertLessEqual(set(parser.fragments) | set(LEGACY_LINKS.values()), set(parser.ids))
+        self.assertEqual(parser.form_count, 0)
 
 
 if __name__ == "__main__":
